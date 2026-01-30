@@ -1,18 +1,30 @@
 export const studies = [
   {
-    title: "Técnico en desarrollo de software",
-    corporation: "SENA - Montería (Córdoba) ",
-    date: "02/2019 – 12/2019",
+    title: "Ingenierie Informatique 2 ème année ",
+    corporation: "RIIS (Rapus International institute School) - Yaounde",
+    date: "09/2025",
   },
   {
-    title: "Desarrollador Front-end React Js",
-    corporation: "Alura Latam - Remoto",
-    date: "04/2023 – 09/2023",
+    title: "Ingenierie Informatique 1 ère année ",
+    corporation: "RIIS (Rapus International institute School) - Yaounde",
+    date: "10/2024 – 07/2025",
   },
   {
-    title: "Curso profesional de React Js",
-    corporation: "Código facilito - Remoto",
-    date: "04/2023 – 04/2023",
+    title: "Physiques L3",
+    corporation: "Universite de Yaounde 1 - Yaounde",
+    date: "09/2023 – 06/2024",
+  },
+
+  {
+    title: "Physiques L2",
+    corporation: "Universite de Yaounde 1 - Yaounde",
+    date: "09/2022 – 06/2023",
+  },
+
+  {
+    title: "Physiques L1",
+    corporation: "Universite de Yaounde 1 - Yaounde",
+    date: "09/2021 – 06/2022",
   },
 ];
 
@@ -38,6 +50,8 @@ export const IconKeys = {
   nodejs: "nodejs",
   mongodb: "mongodb",
   vite: "vite",
+  php:"php",
+  mysql:"mysql",
   // here add more icon keys
 };
 
@@ -55,21 +69,23 @@ export const skills = [
     icon: IconKeys.javaScript,
   },
   {
+    title: "php",
+    icon: IconKeys.php,
+  },
+  {
+    title: "mysql",
+    icon: IconKeys.mysql,
+  },
+  {
     title: "Astro",
     icon: IconKeys.astro,
   },
-  {
-    title: "Tailwindcss",
-    icon: IconKeys.tailwind,
-  },
+  
   {
     title: "React Js",
     icon: IconKeys.react,
   },
-  {
-    title: "Next Js",
-    icon: IconKeys.nextjs,
-  },
+ 
   {
     title: "Git",
     icon: IconKeys.git,
@@ -79,9 +95,23 @@ export const skills = [
     title: "Github",
     icon: IconKeys.github,
   },
+
+  {
+    title: "Node Js",
+    icon: IconKeys.nodejs,
+  },
+  /*
   {
     title: "Material UI",
     icon: IconKeys.materialUi,
+  },
+   {
+    title: "Next Js",
+    icon: IconKeys.nextjs,
+  },
+  {
+    title: "Tailwindcss",
+    icon: IconKeys.tailwind,
   },
 
   {
@@ -92,10 +122,7 @@ export const skills = [
     title: "Styled Components",
     icon: IconKeys.styled,
   },
-  {
-    title: "Node Js",
-    icon: IconKeys.nodejs,
-  },
+  
   {
     title: "TypeScript",
     icon: IconKeys.typeScript,
@@ -125,57 +152,38 @@ export const skills = [
   {
     title: "Mongo Db",
     icon: IconKeys.mongodb,
-  },
+  }, */
 ];
 
 export const projects = [
   {
-    img: "../../../img/ecommerce-stripe-2.webp",
-    title: "Ecommerce Stripe",
-    link: "https://ecommerce-stripe-763m.vercel.app/",
-    description: `Proyecto FullStack de un ecommerce con pasarela de pagos stripe integrada, destalles de el product etc.  `,
+    img: "../../../img/capture_hopital.png",
+    title: "Application web hôpital",
+    link: "https",
+    description: `projet FullStack de service hospitaliers. incluant le FrontEnd, le BackEnd et la database.   `,
     technologies: [
       {
-        icon: IconKeys.typeScript,
+        icon: IconKeys.html,
       },
       {
-        icon: IconKeys.nextjs,
+        icon: IconKeys.css,
       },
       {
-        icon: IconKeys.tailwind,
+        icon: IconKeys.php,
       },
       {
-        icon: IconKeys.mongodb,
+        icon: IconKeys.javaScript,
       },
       {
-        icon: IconKeys.stripe,
+        icon: IconKeys.mysql,
       },
     ],
   },
   {
-    img: "../../../img/nexanime.webp",
-    title: "NexAnime",
-    link: "https://nexanime.vercel.app",
-    description: `plataforma de anime para ver los animes en tendencia , más valorados , estadísticas.`,
-    technologies: [
-      {
-        icon: IconKeys.typeScript,
-      },
-      {
-        icon: IconKeys.nextjs,
-      },
-      {
-        icon: IconKeys.tailwind,
-      },
-    ],
-  },
-  {
-    img: "../../../img/cyberpunk.webp",
-    title: "cyberpunk",
-    link: "https://preeminent-liger-266356.netlify.app/",
-    description: `este proyecto se trata de un clon de la pagína de cyberpunk , donde
-      el ususario puede ver los tailer de él juegos y también los
-      episodios de la serie....`,
+    img: "../../../img/capture_noel.png",
+    title: "site web vitrine",
+    link: "#",
+    description: `plateforme de presentation des services de vente d'une structure.`,
     technologies: [
       {
         icon: IconKeys.html,
@@ -186,18 +194,23 @@ export const projects = [
       {
         icon: IconKeys.javaScript,
       },
+      /*
+      {
+        icon: IconKeys.php,
+      },
+      {
+        icon: IconKeys.mysql,
+      }, */
     ],
   },
   {
-    img: "../../../img/store-games.webp",
-    title: "Store games",
-    link: "https://store-games-site.netlify.app/",
-    description: `Simulando una página de juegos , consumiendo la API de rawg api
-      donde los usuarios pueden buscar videojuegos, ver sus detalles como
-      creadores , calificaciones,tiendas donde comprar.....`,
+    img: "../../../img/capture_restaurant.png",
+    title: "site web restaurant",
+    link: "#",
+    description: `plateforme dédiée à la présentation des spécialités d'un restaurant,  favorisant une meilleure approche pour ses clients.`,
     technologies: [
       {
-        icon: IconKeys.react,
+        icon: IconKeys.html,
       },
       {
         icon: IconKeys.css,
@@ -205,58 +218,89 @@ export const projects = [
       {
         icon: IconKeys.javaScript,
       },
+      /*
       {
-        icon: IconKeys.tailwind,
+        icon: IconKeys.php,
       },
       {
-        icon: IconKeys.reactQuery,
-      },
+        icon: IconKeys.mysql,
+      },*/
     ],
   },
   {
-    img: "../../../img/movie.webp",
-    title: "Movie Tv",
-    link: "https://movietvsite.netlify.app/",
-    description: `simulando una página de películas , consumiendo la API de themovietv
-              donde los usuarios pueden buscar películas y ver trailer.....`,
+    img: "../../../img/capture_site.png",
+    title: "Application web scolaire",
+    link: "https://github.com/njoyajacques04/RIIS-GESTION-ACADEMIQUE.git",
+    description: `plateforme de gestion complète d'un institut universitaire. contenant FrontEnd, BackEnd et Database.`,
     technologies: [
       {
-        icon: IconKeys.react,
+        icon: IconKeys.html,
       },
       {
         icon: IconKeys.css,
       },
       {
+        icon: IconKeys.php,
+      },
+      {
         icon: IconKeys.javaScript,
       },
       {
-        icon: IconKeys.tailwind,
+        icon: IconKeys.mysql,
       },
+    ],
+  },
+  {
+    img: "../../../img/capture_coding.png",
+    title: "site web vitrine",
+    link: "#",
+    description: `site web dédié à la  presentation des services d'une entreprise informatique.`,
+    technologies: [
+     {
+        icon: IconKeys.html,
+      },
+      {
+        icon: IconKeys.css,
+      },
+      /*
+      {
+        icon: IconKeys.php,
+      }, */
+      {
+        icon: IconKeys.javaScript,
+      },
+      /*
+      {
+        icon: IconKeys.mysql,
+      }, */
     ],
   },
 
   {
-    img: "../../../img/fit-nation.webp",
-    title: "gym",
-    link: "https://fitnation.netlify.app/",
-    description: `landing page de una gym por ahora es una landing todavia está en
-              desarrollo la idea es que los usuarios puedan comprar productos de
-              el gym`,
+    img: "../../../img/capture_e-commerce.png",
+    title: "site web e-commerce",
+    link: "#",
+    description: `plateforme forme dédiée aux ventes en ligne,
+     contentant une  base de données complète et un système de payement sécurisé intégré `,
     technologies: [
       {
-        icon: IconKeys.react,
+        icon: IconKeys.html,
       },
       {
         icon: IconKeys.css,
       },
       {
+        icon: IconKeys.php,
+      },
+      {
         icon: IconKeys.javaScript,
       },
       {
-        icon: IconKeys.tailwind,
+        icon: IconKeys.mysql,
       },
     ],
   },
+/*
   {
     img: "../../../img/spotify.webp",
     title: "Spotify-Clone",
@@ -324,5 +368,5 @@ export const projects = [
         icon: IconKeys.shadcn,
       },
     ],
-  },
+  },**/
 ];
