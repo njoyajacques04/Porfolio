@@ -1,29 +1,27 @@
 export const studies = [
   {
-    title: "Ingenierie Informatique 2 ème année ",
-    corporation: "RIIS (Rapus International institute School) - Yaounde",
+    title: "Computer Engineering – 2nd Year",
+    corporation: "RIIS (Rapus International Institute School) – Yaoundé",
     date: "09/2025",
   },
   {
-    title: "Ingenierie Informatique 1 ère année ",
-    corporation: "RIIS (Rapus International institute School) - Yaounde",
+    title: "Computer Engineering – 1st Year",
+    corporation: "RIIS (Rapus International Institute School) – Yaoundé",
     date: "10/2024 – 07/2025",
   },
   {
-    title: "Physiques L3",
-    corporation: "Universite de Yaounde 1 - Yaounde",
+    title: "Physics – 3rd Year (L3)",
+    corporation: "University of Yaoundé I – Yaoundé",
     date: "09/2023 – 06/2024",
   },
-
   {
-    title: "Physiques L2",
-    corporation: "Universite de Yaounde 1 - Yaounde",
+    title: "Physics – 2nd Year (L2)",
+    corporation: "University of Yaoundé I – Yaoundé",
     date: "09/2022 – 06/2023",
   },
-
   {
-    title: "Physiques L1",
-    corporation: "Universite de Yaounde 1 - Yaounde",
+    title: "Physics – 1st Year (L1)",
+    corporation: "University of Yaoundé I – Yaoundé",
     date: "09/2021 – 06/2022",
   },
 ];
@@ -158,10 +156,11 @@ export const skills = [
 export const projects = [
   {
     img: "../../../img/capture_hopital.png",
-    title: "Application web hôpital",
-    link: "https",
-    description: `projet FullStack de service hospitaliers. incluant le FrontEnd, le BackEnd et la database.   `,
-    technologies: [
+   title: "Hospital Management Web Application",
+    link: "https://template-hospital.vercel.app/",
+    description: `Developed a full-stack web application to streamline hospital services, integrating frontend, backend, and database systems for efficient management.`,
+    technologies:
+[
       {
         icon: IconKeys.html,
       },
@@ -181,10 +180,11 @@ export const projects = [
   },
   {
     img: "../../../img/capture_noel.png",
-    title: "site web vitrine",
-    link: "#",
-    description: `plateforme de presentation des services de vente d'une structure.`,
-    technologies: [
+    title: "Showcase Website",
+    link: "https://template-noel.vercel.app/",
+    description: `A platform presenting the sales services of a company.`,
+    technologies:
+    [
       {
         icon: IconKeys.html,
       },
@@ -205,10 +205,11 @@ export const projects = [
   },
   {
     img: "../../../img/capture_restaurant.png",
-    title: "site web restaurant",
-    link: "#",
-    description: `plateforme dédiée à la présentation des spécialités d'un restaurant,  favorisant une meilleure approche pour ses clients.`,
-    technologies: [
+    title: "Restaurant Website",
+    link: "https://template-restaurant-neon.vercel.app/",
+    description: `A platform showcasing a restaurant's specialties, enhancing customer engagement.`,
+    technologies:
+    [
       {
         icon: IconKeys.html,
       },
@@ -229,10 +230,11 @@ export const projects = [
   },
   {
     img: "../../../img/capture_site.png",
-    title: "Application web scolaire",
-    link: "https://github.com/njoyajacques04/RIIS-GESTION-ACADEMIQUE.git",
-    description: `plateforme de gestion complète d'un institut universitaire. contenant FrontEnd, BackEnd et Database.`,
-    technologies: [
+     title: "Academic Management Web Application",
+      link: "https://github.com/njoyajacques04/RIIS-GESTION-ACADEMIQUE.git",
+      description: `A full-stack platform for comprehensive management of a university institute, integrating frontend, backend, and database.`,
+      technologies:
+    [
       {
         icon: IconKeys.html,
       },
@@ -252,10 +254,11 @@ export const projects = [
   },
   {
     img: "../../../img/capture_coding.png",
-    title: "site web vitrine",
-    link: "#",
-    description: `site web dédié à la  presentation des services d'une entreprise informatique.`,
-    technologies: [
+    title: "Showcase Website",
+    link: "https://template-coding.vercel.app/",
+    description: `A website presenting the services of an IT company.`,
+    technologies:
+  [
      {
         icon: IconKeys.html,
       },
@@ -278,11 +281,11 @@ export const projects = [
 
   {
     img: "../../../img/capture_e-commerce.png",
-    title: "site web e-commerce",
-    link: "#",
-    description: `plateforme forme dédiée aux ventes en ligne,
-     contentant une  base de données complète et un système de payement sécurisé intégré `,
-    technologies: [
+     title: "E-commerce Website",
+      link: "https://template-ecommerce-neon.vercel.app/",
+      description: `An online sales platform with a complete database and integrated secure payment system.`,
+      technologies:
+      [
       {
         icon: IconKeys.html,
       },
